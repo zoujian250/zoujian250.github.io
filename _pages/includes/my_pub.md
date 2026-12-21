@@ -4,15 +4,21 @@ My full paper list is shown at [my personal homepage](https://zoujian250.github.
 
 #### 🧑‍🎨 2026
 
+- Jihe Wu, Genhong Wang, Wen Tan, Fanyang Meng, **Jian Zou**, Hao Qi, and Yongsheng Liang*, GRAPHJSCC: Deep joint source-channel coding with sir-conditioned graph topology, **<i>2027 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP) (Under Review)</i>**. 
+
+- Hao Qi, Ye Wang, **Jian Zou**, Fanyang Meng, Zhongqiang Zhang, Bin Li, and Yongsheng Liang*, Deep-Unfolded Joint Channel–Semantic Inference Network for Robust Deep JSCC, **<i>IEEE Transactions on Vehicular Technology (Under Review)</i>**. 
+
 - Wenwu Xie, Zhuo Sun, Zilong Li, Liang Yang, **Jian Zou**, Sum Semantic Rate Maximization for Movable Antenna-Assisted Multiuser Communications, **<i>IEEE Communications Letters (IEEE CL) (Under Review)</i>**. 
 
-- **Jian Zou**, Mengchao Guo, Bohuai Xiao, Wenwu Xie, Fanyang Meng,  Renhai Feng, Liang Yang, and Yongsheng Liang*, Power-Adaptive Superposition Coding-Based Semantic Communication for Video Transmission, **<i>IEEE Transactions on Wireless Communications (Under Review)</i>**. 
+- Wenwu Xie, Li Chen, **Jian Zou**, Liang Yang, Ji Wang, Peng Zhu*, Power-Adaptive Superposition Coding-Based Secure Semantic Communication System for Image Transmission, **<i>IEEE Internet of Things Journal (Under Review)</i>**. 
+
+- **Jian Zou**, Mengchao Guo, Bohuai Xiao, Wenwu Xie, Fanyang Meng, Liang Yang, and Yongsheng Liang*, Power-Adaptive Superposition Coding-Based Semantic Communication for Video Transmission, **<i>IEEE Transactions on Wireless Communications (Under Review)</i>**. 
 
 - Hao Qi, Ye Wang, **Jian Zou**, Fanyang Meng, Zhongqiang Zhang, Bin Li, and Yongsheng Liang*, [Compressed-Sensing-Based Deep JSCC for Resource-Constrained Remote Sensing Transmission](https://ieeexplore.ieee.org/document/11643920), **<i>IEEE Wireless Communications Letters</I>**. 
 
 - Yangxuan Cheng, Fanyang Meng, **Jian Zou**,  Jiacheng Xie,  Zhongqiang Zhang, Ye Wang, and Yongsheng Liang*, [Variable-length finite-rate CSI feedback with generative priors](https://ieeexplore.ieee.org/document/11690624), **<i>IEEE Wireless Communications Letters</I>**. 
 
-- Wenwu Xie, Zilong Li, **Jian Zou**, Ji Wang, Dan Yu*, Liang Yang, and Xingwang Li, A two-stage optimization framework for movable antenna: From positioning to trajectory tracking, **<i>IEEE Transactions on Cognitive Communications and Networking (Under Review)</i>**. 
+- Wenwu Xie, Zilong Li, **Jian Zou**, Liang Yang, and Zhengqiang Wang, Sum rate maximization for movable antenna via positioning and trajectory optimization, **<i>IEEE Transactions on Vehicular Technology (Under Review)</i>**. 
 
 - Wenwu Xie, Li Chen, **Jian Zou**, Jie Zhang, Renhai Feng, Zhengqiang Wang, Jun Zhang*, [Secure semantic communication for 6G: Architecture, challenges, and future directions](https://ieeexplore.ieee.org/document/11568253), **<i>IEEE Network</i>**. 
 
